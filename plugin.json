@@ -1,0 +1,12 @@
+{
+  "name": "neon-astra-dev-team",
+  "displayName": "Neon + Astra Dev Team",
+  "version": "1.0.0",
+  "description": "Opt-in cross-model engineering team workflow: Gemini Neon (Architect + isolated worktree Programmer) paired with GPT-6.3 Astra (read-only Senior Reviewer) across design review, Gate 1, staged implementation, global verification, Gate 2, and release.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use neon-astra-dev-team to design and implement a new feature with Gate 1 and Gate 2 approvals",
+    "Run Stage 0 of neon-astra-dev-team to audit this codebase with Astra before proposing improvements",
+    "Use neon-astra-dev-team to safely refactor this module in an isolated Git worktree"
+  ]
+}

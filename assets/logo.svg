@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Neon + Astra Dev Team Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <!-- ~10% outer safe margin (26px) for center-crop safety on light and dark themes -->
+  <rect x="26" y="26" width="204" height="204" rx="44" fill="url(#bgGrad)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="4"/>
+
+  <!-- Left Architect / Programmer Node (Neon) -->
+  <circle cx="92" cy="100" r="24" fill="#FFFFFF" fill-opacity="0.96"/>
+  <path d="M92 84 L96.5 95.5 L108 100 L96.5 104.5 L92 116 L87.5 104.5 L76 100 L87.5 95.5 Z" fill="#1D4ED8"/>
+
+  <!-- Right Independent Reviewer Shield (Astra) -->
+  <path d="M166 76 L190 85 V107 C190 123 179 135 166 141 C153 135 142 123 142 107 V85 Z" fill="url(#shieldGrad)" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M156 106 L163 113 L177 98" fill="none" stroke="#1E293B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cross-model convergence arc -->
+  <path d="M118 96 Q130 84 140 94" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 0"/>
+  <path d="M140 112 Q129 124 116 113" fill="none" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Bottom Worktree + Gate Check Bar -->
+  <rect x="64" y="160" width="128" height="32" rx="16" fill="#0F172A" fill-opacity="0.45" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="88" cy="176" r="6" fill="#34D399"/>
+  <line x1="94" y1="176" x2="122" y2="176" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="128" cy="176" r="6" fill="#FBBF24"/>
+  <line x1="134" y1="176" x2="162" y2="176" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="168" cy="176" r="6" fill="#38BDF8"/>
+</svg>
