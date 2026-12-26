@@ -2,6 +2,7 @@
   "name": "neon-astra-dev-team",
   "displayName": "Neon + Astra Dev Team",
   "version": "1.0.0",
+  "repository": "https://github.com/flycooler/neon-astra-dev-team",
   "description": "Opt-in cross-model engineering team workflow: Gemini Neon (Architect + isolated worktree Programmer) paired with GPT-6.3 Astra (read-only Senior Reviewer) across design review, Gate 1, staged implementation, global verification, Gate 2, and release.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

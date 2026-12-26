@@ -46,11 +46,11 @@ This entire directory (`neon-astra-dev-team/`) is **100% self-contained and port
    - Initialize a Git repo inside this directory (or copy it to a dedicated repo) and push to GitHub, or zip/share the folder directly.
 2. **Install on Linux / macOS:**
    ```bash
-   git clone <repo-url> ~/.gemini/config/plugins/neon-astra-dev-team
+   git clone https://github.com/flycooler/neon-astra-dev-team.git ~/.gemini/config/plugins/neon-astra-dev-team
    ```
 3. **Install on Windows 11 (PowerShell):**
    ```powershell
-   git clone <repo-url> "$env:USERPROFILE\.gemini\config\plugins\neon-astra-dev-team"
+   git clone https://github.com/flycooler/neon-astra-dev-team.git "$env:USERPROFILE\.gemini\config\plugins\neon-astra-dev-team"
    ```
 4. **Prerequisites for Senior Reviewer (GPT-6.3 Astra):**
    - Install OpenAI Codex CLI (`codex`) and sign in with an account that has access to `gpt-6.3-astra`.
